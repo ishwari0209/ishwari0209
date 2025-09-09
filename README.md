@@ -12,7 +12,7 @@
 
 ### 🚀 About Me  
 
- <div align="left">  
+
 🔭 I’m currently working on **Portfolio**  
 🌱 I’m learning **NodeJS, MongoDB**  
 🤝 I’m looking for help with **Gensen hueng**  
